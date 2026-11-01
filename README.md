@@ -39,6 +39,8 @@ ilang-openclaw/
 
 ### DeAI `v1.1.4` -- Make AI Drafts Sound Like You / 去AI味引擎
 
+**What iLang is.** iLang is I Language, the native language of AI; in human terms, a protocol. The full statement is on [ilang.ai](https://ilang.ai/faq/).
+
 Three-layer DeAI: clean filler phrases, restructure for natural rhythm, mark positions for authentic voice. Supports Chinese, English, Japanese, Korean.
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/DeAI) | [**Details**](./skills/DeAI/SKILL.md)
