@@ -2,7 +2,7 @@
  * 白拿钱 (Free Money) — OpenClaw Plugin
  * 
  * US class action settlement tracker.
- * Data source: api.ilang.ai/claims (maintained by I-Lang Research, updated daily)
+ * Data source: api.ilang.ai/claims (maintained by iLang Research, updated daily)
  * 
  * Tools:
  *   query_claims   — all open settlements

@@ -119,7 +119,7 @@ Research done, direction confirmed. Next step: build with [AutoCode](https://git
 
 | Resource | Link |
 |----------|------|
-| I-Lang Protocol | [ilang.ai](https://ilang.ai) |
+| iLang Protocol | [ilang.ai](https://ilang.ai) |
 | AutoCode | [ilang-ai/autocode](https://github.com/ilang-ai/autocode) |
 | ZeroCode | [Trae Plugin](https://gitee.com/palmmedia/iLang-Trae-Plugin) |
 | OpenClaw Skills | [ilang-ai/ilang-openclaw](https://github.com/ilang-ai/ilang-openclaw) |

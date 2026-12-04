@@ -68,7 +68,7 @@ Build an SEO automation system: Google APIs for first-party data → LLM content
 | Niche research | Niche-Awesome | 6-step BRD research, find what to build | [ClawHub](https://clawhub.ai/adsorgcn/niche-awesome) |
 | Dead site revival | Lazarus | Recover high-DA dead sites, generate original content from expired pages | [ClawHub](https://clawhub.ai/adsorgcn/lazarus) |
 | Original content | DeAI | Remove AI fingerprints, three-layer editing | [ClawHub](https://clawhub.ai/adsorgcn/deai) |
-| Prompt compression | I-Lang Compress | 88 verbs + 29 core modifiers, prompt compression | [ClawHub](https://clawhub.ai/adsorgcn/ilang-compress) |
+| Prompt compression | iLang Compress | 88 verbs + 29 core modifiers, prompt compression | [ClawHub](https://clawhub.ai/adsorgcn/ilang-compress) |
 
 ---
 
@@ -92,7 +92,7 @@ Special thanks to [Gefei (哥飞)](https://seo.web.cafe/) for officially authori
 
 | Resource | Link |
 |----------|------|
-| I-Lang Protocol | [ilang.ai](https://ilang.ai) |
+| iLang Protocol | [ilang.ai](https://ilang.ai) |
 | Skill Marketplace | [clawhub.ai](https://clawhub.ai) |
 | Gefei SEO | [seo.web.cafe](https://seo.web.cafe/) |
 | GitHub | [ilang-ai/ilang-openclaw](https://github.com/ilang-ai/ilang-openclaw) |

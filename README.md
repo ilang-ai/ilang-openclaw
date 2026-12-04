@@ -1,9 +1,11 @@
 # iLang OpenClaw — Skills + Plugins
 
+iLang skills and plugins for OpenClaw, Hermes and other AI agents: instruction-only skills and OpenClaw plugins written in the iLang protocol. 88 verbs, zero install, zero ambiguity.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Skills](https://img.shields.io/badge/Skills-10%20Published-blue)](#skills)
 [![Plugins](https://img.shields.io/badge/Plugins-2%20Published-blue)](#plugins)
-[![Protocol](https://img.shields.io/badge/iLang-v4.0-purple)](https://ilang.ai)
+[![Protocol](https://img.shields.io/badge/iLang-5.1.3-purple)](https://github.com/ilang-ai/ilang-spec)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865125.svg)](https://doi.org/10.5281/zenodo.22865125)
 
 > **Skills** = instruction-only text, paste into any AI, zero dependencies.
@@ -37,7 +39,7 @@ ilang-openclaw/
 
 ## Skills
 
-### DeAI `v1.1.4` -- Make AI Drafts Sound Like You / 去AI味引擎
+### DeAI `v1.6.1` -- Make AI Drafts Sound Like You / 去AI味引擎
 
 **What iLang is.** iLang is I Language, the native language of AI; in human terms, a protocol. The full statement is on [ilang.ai](https://ilang.ai/faq/).
 
@@ -47,7 +49,7 @@ Three-layer DeAI: clean filler phrases, restructure for natural rhythm, mark pos
 
 ---
 
-### Niche-Awesome `v1.0.0` -- 解决新手AI做产品，不知道做什么的痛点
+### Niche-Awesome `v1.0.6` -- 解决新手AI做产品，不知道做什么的痛点
 
 90%的独立开发者第一步就走错了：先写代码，做完才发现没人要。Niche-Awesome是一套完整的6步调研流程（趋势验证→竞品差评挖掘→用户画像→市场规模→定价策略→竞争定位），3小时带你从"不知道做什么"到一份完整的BRD调研文档。AI引导你搜，你动手搜，AI帮你分析。中英双语。
 
@@ -55,7 +57,7 @@ Complete 6-step niche product research: from "I don't know what to build" to a f
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/Niche-Awesome) | [**Details**](./skills/Niche-Awesome/SKILL.md)
 
-### SEO-Awesome `v1.0.0` — 出海SEO自动化：一手数据驱动，零第三方工具费
+### SEO-Awesome `v1.2.6` — 出海SEO自动化：一手数据驱动，零第三方工具费
 
 不教你"怎么做SEO"，教你"怎么搭一个自己会跑的SEO系统"。Google API全家桶拿一手数据（Keyword Planner/Search Console/Places/Trends，全免费），PSEO批量页面生成（API数据+LLM组装+模板渲染+Cron自动发布），GA4 Data API自动化复盘（每天自动拉数据，AI按数据调整生成策略）。变现affiliate优先，AdSense兜底。零代码，零第三方工具费。哥飞授权612篇实战文章作为方法论补充，核心框架iLang团队原创。
 
@@ -63,7 +65,7 @@ Complete 6-step niche product research: from "I don't know what to build" to a f
 
 ---
 
-### WeChat-Awesome `v1.0.0` -- 微信公众号写作助手
+### WeChat-Awesome `v1.1.5` -- 微信公众号写作助手
 
 素材→爆文结构重组→MD文件→封面图iLang提示词。内置品牌脱敏、平台合规、自查清单。纯中文。
 
@@ -79,7 +81,7 @@ Track open class action settlements in US, Canada, UK, Australia. Filter no-proo
 
 ---
 
-### lazarus `v1.0.2` -- Bring Dead Websites Back to Life
+### lazarus `v2.0.2` -- Bring Dead Websites Back to Life
 
 Recover Google-indexed content from defunct websites via Wayback Machine. Pairs with AutoCode for one-click deployment.
 
@@ -87,25 +89,25 @@ Recover Google-indexed content from defunct websites via Wayback Machine. Pairs 
 
 ---
 
-### everything-is-ok `v1.0.4` -- Universal Prompt Compression
+### everything-is-ok `v1.0.5` -- Universal Prompt Compression
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/everything-is-ok) | [**Details**](./skills/everything-is-ok/SKILL.md)
 
 ---
 
-### no-prompt `v1.0.2` -- AI Writes Prompts For You
+### no-prompt `v1.0.3` -- AI Writes Prompts For You
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/no-prompt) | [**Details**](./skills/no-prompt/SKILL.md)
 
 ---
 
-### less-token `v1.0.4` -- Compress Prompts
+### less-token `v1.0.5` -- Compress Prompts
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/less-token) | [**Details**](./skills/less-token/SKILL.md)
 
 ---
 
-### ilang-compress `v2.3.2` -- Original Compression Engine
+### ilang-compress `v2.3.4` -- Original Compression Engine
 
 [**Install on ClawHub**](https://clawhub.ai/adsorgcn/ilang-compress) | [**Details**](./skills/ilang-compress/SKILL.md)
 
@@ -113,7 +115,7 @@ Recover Google-indexed content from defunct websites via Wayback Machine. Pairs 
 
 ## Plugins
 
-### freemoney-plugin `v1.0.0` -- 白拿钱 Native Integration
+### freemoney-plugin `v1.0.2` -- 白拿钱 Native Integration
 
 Same data as the skill, but runs as real code inside OpenClaw:
 
@@ -129,7 +131,7 @@ openclaw plugins install clawhub:@adsorgcn/freemoney-plugin
 
 ---
 
-### soulforge-plugin `v1.0.0` -- 灵魂打印机
+### soulforge-plugin `v4.1.1` -- 灵魂打印机
 
 输入人名或语料，蒸馏写作风格，自动覆盖soul.md：
 

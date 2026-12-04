@@ -1,6 +1,6 @@
 ---
 name: freemoney
-description: "白拿钱 — 美国、加拿大、英国、澳洲集体诉讼理赔追踪技能。监控多国开放案件，筛选免凭证案件。数据源覆盖OpenClassActions、TopClassActions、ClaimDepot及各国官方公告。纯中文交互，I-Lang v4.0协议驱动。被动查询工具，不主动推送（推送功能见freemoney-plugin插件版）。"
+description: "白拿钱 — 美国、加拿大、英国、澳洲集体诉讼理赔追踪技能。监控多国开放案件，筛选免凭证案件。数据源覆盖OpenClassActions、TopClassActions、ClaimDepot及各国官方公告。纯中文交互，iLang 协议驱动。被动查询工具，不主动推送（推送功能见freemoney-plugin插件版）。"
 version: 1.3.0
 author: ilang-ai
 homepage: https://ilang.ai
@@ -21,7 +21,7 @@ tags:
 美国、加拿大、英国、澳洲集体诉讼理赔追踪技能。帮你盯着多国理赔平台，用中文查询案件，免凭证的单独标出来。
 
 数据来源：OpenClassActions.com + TopClassActions.com + ClaimDepot.com
-数据接口：api.ilang.ai/claims（I-Lang Research维护，每日更新）
+数据接口：api.ilang.ai/claims（iLang Research维护，每日更新）
 
 ## 适合谁
 
@@ -134,5 +134,5 @@ QQ群：615298
 
 MIT - 免费使用、分享、二次开发。
 
-© 2026 I-Lang Research, iLang Inc., Canada.
+© 2026 iLang Research, iLang Inc., Canada.
 

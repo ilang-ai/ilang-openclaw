@@ -1,7 +1,7 @@
 {
   "name": "ilang-compress",
   "version": "2.2",
-  "description": "Compress natural language prompts into I-Lang — AI-native structured instructions.",
+  "description": "Compress natural language prompts into iLang — AI-native structured instructions.",
   "author": "ilang-ai",
   "homepage": "https://ilang.ai",
   "repository": "https://github.com/ilang-ai/ilang-openclaw",
@@ -14,6 +14,6 @@
   },
   "output": {
     "type": "text",
-    "description": "Compressed I-Lang instruction"
+    "description": "Compressed iLang instruction"
   }
 }

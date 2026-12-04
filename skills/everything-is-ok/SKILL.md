@@ -1,6 +1,6 @@
 ---
 name: everything-is-ok
-description: "无所不能 — Universal prompt compression protocol. Translate natural language into compressed I-Lang syntax. Text-to-text translator only — does not access files, URLs, or external resources. I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Instruction-only, no code, no credentials."
+description: "无所不能 — Universal prompt compression protocol. Translate natural language into compressed iLang syntax. Text-to-text translator only — does not access files, URLs, or external resources. iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Instruction-only, no code, no credentials."
 version: 1.0.5
 author: ilang-ai
 homepage: https://ilang.ai
@@ -19,14 +19,14 @@ tags:
 
 # Everything is OK（无所不能）
 
-Universal prompt compression protocol. Translate any natural language prompt into compressed I-Lang syntax.
+Universal prompt compression protocol. Translate any natural language prompt into compressed iLang syntax.
 
 **This skill is a text-to-text translator only.** It does not access files, fetch URLs, or execute commands. It only converts your text into compressed syntax.
 
 ## What You Get
 
 1. **Structured prompts** — Compress long prompts into structured instructions.
-2. **Cross-platform** — I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
+2. **Cross-platform** — iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
 3. **Complete answers** — AI provides full details with clear structure.
 4. **Privacy friendly** — Compressed text is shorter, sending less data.
 
@@ -70,7 +70,7 @@ After pasting, try:
 
 ## Tested Platforms
 
-I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Results by model are published on ilang.ai/benchmark/, tests conducted May 2026.
+iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Results by model are published on ilang.ai/benchmark/, tests conducted May 2026.
 
 ## Links
 
@@ -83,5 +83,5 @@ I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and 
 
 MIT — Free to use, share, and build on.
 
-© 2026 I-Lang Research, iLang Inc., Canada.
+© 2026 iLang Research, iLang Inc., Canada.
 

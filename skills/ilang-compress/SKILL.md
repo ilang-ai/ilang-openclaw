@@ -1,28 +1,28 @@
 ---
 name: ilang-compress
 version: 2.3.4
-description: "Compress natural language prompts into I-Lang — AI-native structured instructions. Output is text notation only — review before passing to execution agents."
+description: "Compress natural language prompts into iLang — AI-native structured instructions. Output is text notation only — review before passing to execution agents."
 homepage: https://ilang.ai
 metadata:
   clawdbot:
     emoji: "🗜️"
 ---
 
-# I-Lang Compress
+# iLang Compress
 
 An AI-native prompt compression protocol created by a Chinese developer.
 
-Compress natural language prompts into dense structured instructions. Zero training needed. I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
+Compress natural language prompts into dense structured instructions. Zero training needed. iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
 
-> **Safety note**: I-Lang output is text notation, not executable code. The instruction set includes action verbs (READ, WRIT, DEL, COPY, SYNC) and resource references (@GH, @DRIVE, @LOCAL) that describe operations in compressed form but do not execute by themselves. If you pass compressed output to an agent or tool that interprets these as commands, real actions may be triggered. Always review before feeding to execution environments.
+> **Safety note**: iLang output is text notation, not executable code. The instruction set includes action verbs (READ, WRIT, DEL, COPY, SYNC) and resource references (@GH, @DRIVE, @LOCAL) that describe operations in compressed form but do not execute by themselves. If you pass compressed output to an agent or tool that interprets these as commands, real actions may be triggered. Always review before feeding to execution environments.
 
-## Why I-Lang
+## Why iLang
 
-Token is money. Every prompt you send to GPT/Claude/Gemini, you pay by token. I-Lang turns a wordy request into a short structured chain. On ilang.ai/prompt-compression/, a request as people write it goes from 169 to 54 tokens (68%) and a terse rewrite from 58 to 54 tokens (7%), measured with tiktoken cl100k_base.
+Token is money. Every prompt you send to GPT/Claude/Gemini, you pay by token. iLang turns a wordy request into a short structured chain. On ilang.ai/prompt-compression/, a request as people write it goes from 169 to 54 tokens (68%) and a terse rewrite from 58 to 54 tokens (7%), measured with tiktoken cl100k_base.
 
 ## How to compress
 
-When the user asks to compress a prompt, convert it to I-Lang syntax following these rules.
+When the user asks to compress a prompt, convert it to iLang syntax following these rules.
 
 ### Syntax
 
@@ -49,7 +49,7 @@ src, dst, path, fmt, lng, sty, ton, len, lim, off, top, bot, srt, grp, whr, mch,
 
 ### Compression Guidelines
 
-- Output the compressed I-Lang instruction first, then a brief explanation of what each step does.
+- Output the compressed iLang instruction first, then a brief explanation of what each step does.
 - Use pipe chains for multi-step operations.
 - Use Greek symbols where applicable (Σ for merge, Δ for diff, φ for filter, etc.)
 - Maximize compression while preserving complete semantics.
@@ -77,7 +77,7 @@ src, dst, path, fmt, lng, sty, ton, len, lim, off, top, bot, srt, grp, whr, mch,
 
 ## Author
 
-Built by iLang Inc. I-Lang is open source under MIT license.
+Built by iLang Inc. iLang is open source under MIT license.
 
-I-Lang v4.0
+iLang v4.0
 

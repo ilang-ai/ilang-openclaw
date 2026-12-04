@@ -1,6 +1,6 @@
 ---
 name: less-token
-description: "Compress verbose summary prompts into structured one-line instructions. Text-to-text translator only — no CLI, no API key, no install, no external dependencies. I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Instruction-only, zero dependencies."
+description: "Compress verbose summary prompts into structured one-line instructions. Text-to-text translator only — no CLI, no API key, no install, no external dependencies. iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Instruction-only, zero dependencies."
 version: 1.0.5
 author: ilang-ai
 homepage: https://ilang.ai
@@ -27,7 +27,7 @@ Compress verbose summarization prompts into structured one-line instructions.
 
 1. **Shorter prompts** — Compress long summarization prompts into one-line instructions.
 2. **Same task** — The compressed instruction asks for the same result.
-3. **Cross-platform** — I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
+3. **Cross-platform** — iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM (results: ilang.ai/benchmark/, May 2026).
 4. **No install** — No CLI, no brew, no npm, no binary, no API key. Copy, paste, done.
 
 ## How to Use
@@ -80,14 +80,14 @@ After pasting, try:
 |---------|----------------|------------|
 | Install required | Yes (brew, npm, binary) | No |
 | API key required | Yes | No |
-| Platforms | Single platform | I-Lang tested on ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM |
+| Platforms | Single platform | iLang tested on ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM |
 | Token efficiency | Standard prompts | Shorter one-line prompts |
 | Setup time | 5-10 minutes | 30 seconds |
 | External dependencies | Multiple | Zero |
 
 ## Tested Platforms
 
-I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Results by model are published on ilang.ai/benchmark/, tests conducted May 2026.
+iLang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and GLM. Results by model are published on ilang.ai/benchmark/, tests conducted May 2026.
 
 ## Links
 
@@ -99,5 +99,5 @@ I-Lang has been tested across ChatGPT, Claude, Gemini, DeepSeek, Kimi, Qwen and 
 
 MIT — Free to use, share, and build on.
 
-© 2026 I-Lang Research, iLang Inc., Canada.
+© 2026 iLang Research, iLang Inc., Canada.
 

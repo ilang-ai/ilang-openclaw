@@ -197,7 +197,7 @@ Generate personality hypotheses from biographical facts, then verify with corpus
 Weight: first-person corpus 100% > behavioral facts 70% > biographical facts 30% > zodiac inference 15%
 When in conflict, corpus wins; inferences yield.
 
-**Step 3: Output (strictly follow I-Lang GENE format below)**
+**Step 3: Output (strictly follow iLang GENE format below)**
 
 ::ILANG::v4.0
 [TYPE:soul]
@@ -251,13 +251,13 @@ When in conflict, corpus wins; inferences yield.
   HYPOTHESES_VERIFIED: number verified
   CONFIDENCE_DISTRIBUTION: HIGH:X / MEDIUM:X / LOW:X
 
-Output only the I-Lang format above. Fill WHY and EVIDENCE for each GENE when possible.`;
+Output only the iLang format above. Fill WHY and EVIDENCE for each GENE when possible.`;
 
       return textResult(`[Distillation prompt generated]
 
 Execute the prompt below with your current model.
 
-After execution, pass the I-Lang GENE output to soulforge_write:
+After execution, pass the iLang GENE output to soulforge_write:
   content: the complete SOUL output
   source: "${source}"
 
@@ -276,7 +276,7 @@ ${prompt}`);
     parameters: {
       type: "object",
       properties: {
-        content: { type: "string", description: "Complete SOUL content in I-Lang GENE format" },
+        content: { type: "string", description: "Complete SOUL content in iLang GENE format" },
         source: { type: "string", description: "Source name (person name)" },
         confirmed: { type: "boolean", description: "false=generate preview and token, true=write (requires valid preview_token)" },
         preview_token: { type: "string", description: "Required when confirmed=true. The token returned from the preview step, proving user reviewed the content." },

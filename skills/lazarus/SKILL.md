@@ -124,11 +124,11 @@ Gate fails, deploy stops. Verdict uncertain, you get asked. Every claim carries 
 | Resource | Link |
 | --- | --- |
 | AutoCode | [github.com/ilang-ai/autocode](https://github.com/ilang-ai/autocode) |
-| I-Lang Protocol | [ilang.ai](https://ilang.ai) |
+| iLang Protocol | [ilang.ai](https://ilang.ai) |
 | OpenClaw Skills | [github.com/ilang-ai/ilang-openclaw](https://github.com/ilang-ai/ilang-openclaw) |
 
 ## License
 
 MIT — Free to use, share, and build on.
 
-© 2026 I-Lang Research, iLang Inc., Canada.
+© 2026 iLang Research, iLang Inc., Canada.
